@@ -49,3 +49,5 @@ AI is a genuinely useful tool when it is pointed at the right problem. It is an 
 ---
 
 *If you are weighing whether AI fits something you are working on, I build practical custom software for small and medium-sized businesses, and I am just as happy to tell you when you do not need it. [Let's talk.](https://adamwills.dev/#contact)*
+
+Already built something with AI? Check whether it's ready with the free [Launch Readiness Checklist](/launch-checklist/).
